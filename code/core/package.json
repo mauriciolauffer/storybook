@@ -321,7 +321,7 @@
     "flush-promises": "^1.0.2",
     "fuse.js": "^3.6.1",
     "get-npm-tarball-url": "^2.1.0",
-    "glob": "^10.5.0",
+    "glob": "^14.0.6",
     "globby": "^14.1.0",
     "host-validation-middleware": "^0.1.2",
     "jiti": "^2.6.1",
